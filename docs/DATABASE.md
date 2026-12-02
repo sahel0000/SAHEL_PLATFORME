@@ -1,0 +1,5 @@
+# Database
+Tables: profiles, super_admins, merchants, stores, store_settings, store_payment_methods, store_domains, subscription_payments, subscriptions, platform_settings, platform_payment_methods, staff_roles, staff_members, categories, products, product_variants, product_images, inventory_movements, delivery_settings, delivery_wilayas, delivery_communes, coupons, coupon_usages, customers, orders, order_items, product_reviews, notifications, audit_logs, wilayas, communes.
+Key RPCs: `request_store`, `place_order`/`quote_order`, `track_order`, `submit_review`, `report_review`, `resolve_store`, `adjust_stock`, `add_staff`, analytics (`store_overview`, `sales_series`, `top_products`, `revenue_by_wilaya`, `coupon_performance`), admin (`admin_review_payment`, `admin_set_store_status`, `admin_extend_subscription`, …), `process_expirations`.
+Delivery prices are never defaulted: each store starts with 69 wilayas **unavailable and unpriced**.
+Backup: Supabase daily backups / PITR; `supabase db dump`; storage buckets must be copied separately; merchants can export orders and delivery rates to Excel.
